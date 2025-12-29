@@ -1,0 +1,39 @@
+h1
+{
+	text-align: center;
+	color: #0f75bc;
+}
+
+h2
+{
+	text-align: center;
+	color: #0f75bc;
+}
+
+h5
+{
+	color: #0f75bc;
+}
+
+
+.Bold
+{
+	font-weight: bold;
+}
+
+.carta
+{
+	background-color: rgb(207, 216, 224);
+}
+
+.btn-primary
+{
+	background-color: #0f75bc;
+	border: none;
+}
+
+.btn-primary:hover 
+{
+	background-color: rgb(35, 137, 208);
+	border: none;
+}

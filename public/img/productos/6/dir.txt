@@ -1,0 +1,4 @@
+display%202%20digitos.jpg
+lcd1602%20teclado.jpg
+oled%2013.jpg
+pantalla%2032%20uno.jpg

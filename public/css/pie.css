@@ -1,0 +1,82 @@
+h2.pie
+{
+	font-size: 20px;
+	color: rgb(0, 102, 173);
+}
+
+a.pie
+{
+	color: rgb(0, 102, 173);
+	font-size: 14px;
+}
+
+a.pie:hover
+{
+	text-decoration: none;
+	color: rgb(45, 147, 218);
+	font-size: 15px;
+}
+
+.container-fluid
+{
+	background-color: rgb(207, 216, 224);
+	color: rgb(0, 102, 173);
+}
+
+.divisiones
+{
+	text-indent: 20px;
+}
+
+@media (max-width: 575.98px) 
+{
+	p.contacto
+	{
+		color: rgb(0, 102, 173);
+		text-indent: 20px;
+		font-size: 12px;
+	}
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) 
+{
+	p.contacto
+	{
+		color: rgb(0, 102, 173);
+		text-indent: 20px;
+		line-height: 10px;
+		font-size: 12px;
+	}
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) 
+{
+	p.contacto
+	{
+		color: rgb(0, 102, 173);
+		text-indent: 20px;
+		font-size: 12px;
+	}
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) 
+{
+	p.contacto
+	{
+		color: rgb(0, 102, 173);
+		text-indent: 20px;
+		line-height: 10px;
+		font-size: 15px;
+	}
+}
+
+@media (min-width: 1200px) 
+{
+	p.contacto
+	{
+		color: rgb(0, 102, 173);
+		text-indent: 20px;
+		line-height: 10px;
+		font-size: 15px;
+	}
+}

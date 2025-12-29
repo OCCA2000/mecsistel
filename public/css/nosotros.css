@@ -1,0 +1,51 @@
+h2
+{
+	color: #0f75bc;
+	text-align: center;
+}
+
+p
+{
+	text-align: justify;
+}
+
+ul.list
+{
+	list-style: none;
+}
+
+a.video
+{
+	color: rgb(0, 102, 173);
+}
+
+a.video:hover
+{
+	text-decoration: none;
+	color: rgb(45, 147, 218);
+}
+
+.titulo
+{
+	color: #0f75bc;
+	font-weight: bold;
+}
+
+@media (max-width: 575.98px) 
+{
+	.col-mitad
+	{
+		border: none;
+	}
+}
+
+@media (min-width: 576px)
+{
+	.col-mitad
+	{
+		border: solid;
+		border-top: none;
+		border-bottom: none;
+		border-color: rgb(207, 216, 224);
+	}
+}

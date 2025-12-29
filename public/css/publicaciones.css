@@ -1,0 +1,17 @@
+h1
+{
+	text-align: center;
+	color: #0f75bc;
+}
+
+.btn-primary
+{
+	background-color: #0f75bc;
+	border: none;
+}
+
+.btn-primary:hover 
+{
+	background-color: rgb(35, 137, 208);
+	border: none;
+}

@@ -1,0 +1,113 @@
+h1
+{
+	color: #0f75bc;
+}
+
+h2
+{
+	color: #0f75bc;
+}
+
+h3
+{
+	color: #0f75bc;
+}
+
+h4
+{
+	color: #0f75bc;
+}
+
+h5
+{
+	color: #0f75bc;
+}
+
+.azul
+{
+	background-color: #0f75bc;
+	border:3px solid #0f75bc;
+	border-radius: 10px;
+}
+
+.blanco
+{
+	background-color: white;
+	border:3px solid white;
+	border-radius: 10px;
+}
+
+.precio
+{
+	font-size: 25px;
+	color: #0f75bc;
+	font-weight: bold;
+}
+
+.btn-primary
+{
+	background-color: #0f75bc;
+	border: none;
+}
+
+.btn-primary:hover 
+{
+	background-color: rgb(35, 137, 208);
+	border: none;
+}
+
+.page-link
+{
+	color: white;
+	background-color: #0f75bc;
+	border: none;
+	border:3px solid #f1f2f3;
+}
+
+.page-link:hover 
+{
+	color: white;
+	background-color: rgb(35, 137, 208);
+	border: none;
+	border:3px solid #f1f2f3;
+}
+
+@media (min-width: 0px) 
+{
+	a.carrito:hover
+	{
+		color: white;
+		top: 10px;
+		text-decoration: none;
+		font-size: 15px;
+	}
+
+	.carrito
+	{
+		color: white;
+		position: relative;
+		top: 10px;
+		font-size: 14px;
+		font-weight: bold;
+	}
+}
+
+@media (min-width: 576px) 
+{
+	a.carrito:hover
+	{
+		color: white;
+		top: 4px;
+		text-decoration: none;
+		font-size: 25px;
+	}
+
+	.carrito
+	{
+		color: white;
+		position: relative;
+		top: 8px;
+		font-size: 20px;
+		font-weight: bold;
+	}
+}

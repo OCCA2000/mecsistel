@@ -1,0 +1,96 @@
+h1
+{
+	color: #0066ad;
+	text-align: center;
+	font-size: 30px;
+	position: relative;
+	top: 5px;
+	bottom: 5px;
+}
+
+h2
+{
+	color: #0f75bc;
+	font-size: 25px;
+}
+
+h4
+{
+	color: #0f75bc;
+}
+
+p
+{
+	font-size: 17px;
+	text-align: justify;
+}
+
+img.carrusel
+{
+	border:3px solid rgb(207, 216, 224);
+	border-radius: 10px;
+}
+
+img.mexis
+{
+	position: absolute;
+	top:10px;
+}
+
+img.sistel
+{
+	position: relative;
+	top:10px;
+	right: 10px;
+}
+
+ul.principal
+{
+	list-style: none;
+}
+
+ul.principal li:before 
+{
+	font-weight: bold;
+	color: #0066ad;
+	content: "> ";
+}
+
+ul.secundario
+{
+	list-style: none;
+}
+
+ul.secundario li:before 
+{
+	font-weight: bold;
+	color: #0066ad;
+	content: "» ";
+}
+
+b.titulo
+{
+	font-size: 18px;
+}
+
+.cur-fondo-gris
+{
+	background-color: rgb(207, 216, 224);
+}
+
+.lista
+{
+	background-color: blue;
+}
+
+.btn-primary
+{
+	background-color: #0f75bc;
+	border: none;
+}
+
+.btn-primary:hover 
+{
+	background-color: rgb(35, 137, 208);
+	border: none;
+}
